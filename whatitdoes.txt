@@ -1,0 +1,28 @@
+// TinyLang - Milestone 1: Arithmetic Expression Interpreter in C
+// --------------------------------------------------------------
+// This is a toy project that demonstrates how to build a simple
+// interpreter from scratch using C. The program supports:
+//   - Basic arithmetic operators: +, -, *, /
+//   - Parentheses for grouping
+//   - Unary + and -
+//   - Integers and floating-point numbers
+//   - Helpful error messages (e.g., division by zero)
+//   - A REPL (Read-Eval-Print Loop) interface
+//
+// 🛠️ Build Instructions:
+//   gcc -O2 -Wall -Wextra -o tinylang tinylang.c
+//
+// ▶️ Run Instructions:
+//   ./tinylang
+//   Then type an expression and press Enter.
+//
+// 💡 Examples:
+//   > 3+5*2
+//   = 13
+//   > (2+3)*4.5
+//   = 22.5
+//   > -3 + 4 * (2 - 7)
+//   = -23
+//
+// Next steps (Milestone 2):
+//   Add variables and assignments (e.g., x = 3*7)
